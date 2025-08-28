@@ -1,0 +1,6 @@
+@TaslManagerAPI_HostAddress = http://localhost:5181
+
+GET {{TaslManagerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
